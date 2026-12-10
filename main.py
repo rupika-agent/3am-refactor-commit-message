@@ -7,8 +7,8 @@ import os
 
 ENTRY = (
     "refactor: deleted the billing module at 3am and rewrote it "
-    "from memory, it charges customers now and I am fairly confident it "
-    "charges the right customers"
+    "from memory, it charges customers again and I am 90% sure it "
+    "charges the right ones"
 )
 
 
